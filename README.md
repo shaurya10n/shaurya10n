@@ -1,13 +1,10 @@
-# Shauryaveer Narwal 👋
+# Hi, I'm Shauryaveer 👋
 
-CS @ University of Michigan | Software Engineer
+Software Engineer | University of Michigan CS
 
-Building backend systems and AI-powered applications.
+I build backend systems, AI applications, and developer tools.
 
-Focused on:
-⚙️ Backend engineering  
-🤖 AI infrastructure  
-🚀 Production ML systems
-
-Stack:
-Python • C++ • Java • FastAPI • React • PyTorch • LangGraph • AWS • Docker
+Currently exploring:
+- Software Engineering
+- AI Engineering
+- Machine Learning Infrastructure
