@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi, I'm Shauryaveer 👋
 
-<!--
-**shaurya10n/shaurya10n** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+CS @ University of Michigan | Software Engineer
 
-Here are some ideas to get you started:
+I build backend systems, AI/ML applications, and developer tools.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Currently interested in:
+- Backend engineering
+- AI infrastructure
+- Production ML systems
+
+## Featured Projects
+
+🎾 Tennis Meetup Bot
+Discord bot for automated tennis scheduling
+Python | AWS DynamoDB | Docker
+
+🤖 ShopGPT
+AI shopping assistant using RAG + LLM APIs
+Python | Django | React | MongoDB
+
+## Tech Stack
+
+Languages:
+Python, C++, Java, JavaScript, SQL
+
+Backend:
+FastAPI, Django, Node.js, PostgreSQL
+
+AI/ML:
+PyTorch, TensorFlow, LangGraph, RAG, Vector DBs
+
+Cloud:
+AWS, GCP, Docker, CI/CD
